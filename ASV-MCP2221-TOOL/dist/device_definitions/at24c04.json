@@ -1,0 +1,14 @@
+{
+  "key": "at24c04",
+  "display_name": "AT24C04",
+  "family": "i2c_eeprom",
+  "size": 512,
+  "page_size": 16,
+  "block_size": 256,
+  "addresses": ["0x50", "0x51"],
+  "write_delay_ms": 10,
+  "retries": 3,
+  "erase_value": "0xFF",
+  "plugin": "generic_i2c_eeprom",
+  "metadata": {"address_width": 1}
+}

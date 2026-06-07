@@ -1,0 +1,15 @@
+{
+  "key": "default_at24c08",
+  "name": "Default AT24C08",
+  "device_key": "at24c08",
+  "version": "1.0",
+  "description": "Default production profile for AT24C08 EEPROM devices.",
+  "fields": [],
+  "production_steps": [
+    {"key": "scan", "label": "Scan", "operation": "scan", "enabled": true},
+    {"key": "erase", "label": "Erase", "operation": "erase", "enabled": true},
+    {"key": "write", "label": "Write", "operation": "write", "enabled": true},
+    {"key": "verify", "label": "Verify", "operation": "verify", "enabled": true},
+    {"key": "backup", "label": "Backup", "operation": "backup", "enabled": true}
+  ]
+}

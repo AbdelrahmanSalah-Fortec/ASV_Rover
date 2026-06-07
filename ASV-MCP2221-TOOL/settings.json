@@ -1,0 +1,10 @@
+{
+  "i2c_speed": "100 kHz",
+  "theme": "Light",
+  "logging_level": "DEBUG",
+  "auto_backup": true,
+  "default_export_folder": ".",
+  "recent_files": [],
+  "programmer_plugin": "mcp2221",
+  "active_profile": ""
+}

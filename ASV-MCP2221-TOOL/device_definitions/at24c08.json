@@ -1,0 +1,14 @@
+{
+  "key": "at24c08",
+  "display_name": "AT24C08",
+  "family": "i2c_eeprom",
+  "size": 1024,
+  "page_size": 16,
+  "block_size": 256,
+  "addresses": ["0x50", "0x51", "0x52", "0x53"],
+  "write_delay_ms": 10,
+  "retries": 3,
+  "erase_value": "0xFF",
+  "plugin": "generic_i2c_eeprom",
+  "metadata": {"address_width": 1}
+}

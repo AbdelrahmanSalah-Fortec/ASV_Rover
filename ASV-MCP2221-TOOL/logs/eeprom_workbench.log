@@ -1,0 +1,33 @@
+2026-06-04 11:31:09,059 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: No module named 'board'
+2026-06-04 11:31:12,418 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: No module named 'board'
+2026-06-04 11:31:25,878 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: No module named 'board'
+2026-06-04 11:31:36,763 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: No module named 'board'
+2026-06-04 11:33:04,664 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: No module named 'board'
+2026-06-04 13:04:59,130 [WARNING] eeprom_workbench.devices.generic_i2c_eeprom: EEPROM operation failed on attempt 1/3: I2C slave address was NACK'd
+2026-06-04 13:04:59,156 [WARNING] eeprom_workbench.devices.generic_i2c_eeprom: EEPROM operation failed on attempt 2/3: I2C slave address was NACK'd
+2026-06-04 13:04:59,202 [WARNING] eeprom_workbench.devices.generic_i2c_eeprom: EEPROM operation failed on attempt 3/3: I2C slave address was NACK'd
+2026-06-04 13:06:39,794 [INFO] eeprom_workbench.services.eeprom_service: Wrote EEPROM image
+2026-06-04 13:06:55,557 [INFO] eeprom_workbench.services.eeprom_service: Read EEPROM: 1024 bytes
+2026-06-04 13:07:18,104 [INFO] eeprom_workbench.services.eeprom_service: Wrote EEPROM image
+2026-06-04 13:07:42,678 [INFO] eeprom_workbench.services.eeprom_service: Wrote EEPROM image
+2026-06-04 15:18:50,942 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: read error
+2026-06-04 15:18:53,828 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: read error
+2026-06-04 15:26:36,383 [WARNING] eeprom_workbench.devices.generic_i2c_eeprom: EEPROM operation failed on attempt 1/3: I2C slave address was NACK'd
+2026-06-04 15:26:36,409 [WARNING] eeprom_workbench.devices.generic_i2c_eeprom: EEPROM operation failed on attempt 2/3: I2C slave address was NACK'd
+2026-06-04 15:26:36,455 [WARNING] eeprom_workbench.devices.generic_i2c_eeprom: EEPROM operation failed on attempt 3/3: I2C slave address was NACK'd
+2026-06-04 15:31:59,048 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: read error
+2026-06-04 15:32:17,640 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: read error
+2026-06-04 15:32:29,308 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: Unrecoverable I2C state failure
+2026-06-04 15:56:35,939 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: I2C write error: max retries reached.
+2026-06-04 15:56:50,248 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: Unrecoverable I2C state failure
+2026-06-04 15:57:04,480 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: read error
+2026-06-04 15:57:44,671 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: I2C write error: max retries reached.
+2026-06-04 15:57:58,422 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: read error
+2026-06-04 15:58:11,544 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: Unrecoverable I2C state failure
+2026-06-04 15:58:24,113 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: read error
+2026-06-04 15:58:38,518 [ERROR] eeprom_workbench.drivers.mcp2221.driver: Programmer hardware initialization failed: Unrecoverable I2C state failure
+2026-06-04 15:59:38,457 [INFO] eeprom_workbench.services.eeprom_service: Read EEPROM: 1024 bytes
+2026-06-04 16:00:05,721 [INFO] eeprom_workbench.services.eeprom_service: Wrote EEPROM image
+2026-06-04 16:00:41,876 [INFO] eeprom_workbench.services.eeprom_service: Wrote EEPROM image
+2026-06-04 16:02:34,624 [INFO] eeprom_workbench.services.eeprom_service: Wrote EEPROM image
+2026-06-04 16:32:39,577 [INFO] eeprom_workbench.services.eeprom_service: Wrote EEPROM image
